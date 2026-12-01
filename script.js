@@ -28,7 +28,7 @@ const T = {
     "facts.partyT": "Garden party",
     "facts.dressT": "Dress code",
     "facts.dress": "Summer formal",
-    "facts.rsvp": "By 1 February 2027, <a href=\"#rsvp\">here on this site</a>",
+    "facts.rsvp": "By 1 March 2027, <a href=\"#rsvp\">here on this site</a>",
 
     "program.title": "Programme",
     "program.fri": "Friday 25 June",
@@ -71,7 +71,7 @@ const T = {
     "stay.how": "The hotel will prepare a price per room, and Magnus will make one joint booking. Send an email to <a href=\"mailto:magnus.wideroe@gmail.com\">magnus.wideroe@gmail.com</a> with your names, the number of guests and the nights you'd like.",
 
     "rsvp.alt": "Magnus and Mathilde in sunglasses in front of turquoise water",
-    "rsvp.lead": "Please reply by 1 February 2027, on behalf of everyone on your invitation.",
+    "rsvp.lead": "Please reply by 1 March 2027, on behalf of everyone on your invitation.",
     "rsvp.name": "Name",
     "rsvp.coming": "Will you come?",
     "rsvp.yes": "Yes",
@@ -94,17 +94,12 @@ const T = {
     "info.dress1": "Summer formal. Women: a long dress, not black. Men: a suit, or a tuxedo if you like.",
     "info.dress2": "It's a garden wedding, so choose shoes and outfits with that in mind. We have a tent with walls that can be put up, and blankets if the weather turns bad.",
     "info.speechT": "Speeches",
-    "info.speech": "We'd like the evening to flow well, with a good mix of speeches and mingling around the tables. All speeches and performances must be agreed with our toastmaster Torjus on <a href=\"tel:+4799346226\">+47 993 46 226</a> in advance, by 1 June 2027 at the latest.",
+    "info.speech": "So that dinner doesn't run too long, speeches are reserved for the best man and maid of honour, parents and siblings. If you'd still like to do a short performance or a drinking game, please contact our toastmaster Torjus on <a href=\"tel:+4799346226\">+47 993 46 226</a>.",
     "info.allergyT": "Allergies",
     "info.allergy": "Add them to your reply.",
     "info.giftT": "Gifts",
     "info.gift1": "Many of our guests are travelling to celebrate this day with us, and we don't expect any gifts. The greatest gift is that you come!",
-    "info.gift2": "We have still been asked for a wish list. If you would like to give something, we would be very happy with:",
-    "info.w0": "A contribution towards our honeymoon (more information to come)",
-    "info.w1": "A camping stove (stormkjøkken) or accessories",
-    "info.w2": "A thermos",
-    "info.w3": "A record player",
-    "info.w4": "A stand mixer (Le Rotier or Ankarsrum)",
+    "info.gift2": "A gift list is coming.",
 
     "foot.sees": "See you there!",
     "foot.top": "Back to top"
